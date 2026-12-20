@@ -1,0 +1,7 @@
+[{"file":"map cities" },
+{ "file":"map cancellation reasons" },
+{"file":"map_rides" },
+{ "file":"map payment methods" },
+{"file":"map ride statuses"},
+{"file":"map vehicle makes"},
+{ "file" : "map_types" }]
